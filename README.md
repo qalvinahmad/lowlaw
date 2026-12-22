@@ -2,7 +2,7 @@
 
 <h1 align="center">lowlaw</h1>
 <p align="center">A short-form video editor built with Flutter for Android, iOS and the web.</p>
-<p align="center"><a href="https://lowlaw-editor.vercel.app">Web preview</a></p>
+<p align="center"><a href="https://lowlaw-teal.vercel.app">Web preview</a></p>
 
 <p align="center"><img src="promo.gif" width="300" alt="lowlaw demo"></p>
 
