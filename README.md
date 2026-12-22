@@ -28,6 +28,21 @@ Video processing and export run on Android and iOS. The web version is for previ
 <img src="assets/previews/preview-6.png" width="200" alt="Export settings">
 </p>
 
+### Desktop web
+
+<p align="center">
+<img src="assets/previews/web-1.png" width="410" alt="Web home">
+<img src="assets/previews/web-2.png" width="410" alt="Web editor">
+</p>
+<p align="center">
+<img src="assets/previews/web-3.png" width="410" alt="Web text templates">
+<img src="assets/previews/web-4.png" width="410" alt="Web stickers">
+</p>
+<p align="center">
+<img src="assets/previews/web-5.png" width="410" alt="Web visual filters">
+<img src="assets/previews/web-6.png" width="410" alt="Web export settings">
+</p>
+
 ## Stack
 
 Flutter, Dart, FFmpeg Kit, Vercel.
